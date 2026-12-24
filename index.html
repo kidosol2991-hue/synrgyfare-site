@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SynrgyFare</title>
+<meta name="description" content="SynrgyFare helps public transport fare compliance teams see where fares go unpaid, plan officer rosters and measure the results. A product of Synrgy Connect Pty Ltd, Sydney.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='16' fill='%230b5d63'/%3E%3Cpath d='M10.5 9.5v13M21.5 9.5v13' stroke='%23fff' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpath d='M14 16h4' stroke='%23f08a5e' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E">
+<meta property="og:title" content="SynrgyFare">
+<meta property="og:description" content="Fare compliance software for public transport. See where fares go missing and recover them with the officers you already have.">
+<meta property="og:url" content="https://synrgyfare.com.au/">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#eef2f1);--ink2:light-dark(#3f4549,#b9c3c2);--ink3:light-dark(#5f6669,#85918f);--line:light-dark(#e3e5e4,#223033);--soft:light-dark(#eef3f2,#132022);--teal:light-dark(#0b5d63,#5fbdb4);--deep:#0b3d41;--coral:#e2683c}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}
+h1,h2{font-family:"Libre Caslon Text",Georgia,serif;font-weight:400;line-height:1.08;font-feature-settings:"lnum" 1}
+.w{max-width:1240px;margin-inline:auto;padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+a{color:var(--teal)}
+:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:6px;background:var(--teal);color:light-dark(#fff,#062124);font-weight:600;text-decoration:none}
+.btn.ghost{background:none;color:inherit;border:1px solid currentColor}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{border-bottom:1px solid var(--line)}
+header .w{display:flex;align-items:center;gap:16px;min-height:72px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font:700 19px "Libre Caslon Text",Georgia,serif}
+header nav{margin-left:auto;display:flex;gap:22px;flex-wrap:wrap}
+header nav a{color:var(--ink2);text-decoration:none;font-weight:500;font-size:15px;padding-block:10px}
+header nav a:hover{color:var(--ink)}
+@media(max-width:640px){header nav{display:none}}
+</style>
+<header><div class="w">
+<a class="logo" href="#top"><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="16" fill="#0b5d63"/><path d="M10.5 9.5v13M21.5 9.5v13" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M14 16h4" stroke="#f08a5e" stroke-width="2.6" stroke-linecap="round"/></svg>SynrgyFare</a>
+<nav><a href="#what">What it does</a><a href="#pilot">Pilot</a><a href="#trust">Safeguards</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<style>
+.hero{padding-block:clamp(40px,6vw,80px) 0;background:linear-gradient(var(--bg) 62%,var(--deep) 62%)}
+.hero .w{display:grid;gap:36px}
+.hero h1{font-size:clamp(38px,5.4vw,64px);max-width:15ch;text-wrap:balance}
+.hero p{font-size:19px;color:var(--ink2);max-width:56ch}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.shot{border-radius:12px;overflow:hidden;box-shadow:0 24px 60px rgba(8,30,32,.28);border:1px solid var(--line);background:#fff}
+.shot img{display:block;width:100%;height:auto}
+.hero small{display:block;color:#cfe3e0;font-size:13px;padding-block:14px 40px}
+</style>
+<section class="hero" id="top"><div class="w">
+<div style="display:grid;gap:22px">
+<h1>See where fares go missing. Recover them with the officers you already have.</h1>
+<p>SynrgyFare gives fare compliance teams a daily picture of unpaid travel by location and hour, builds the week's officer roster around it, and measures whether it worked.</p>
+<div class="cta"><a class="btn" href="#contact">Book a demo</a><a class="btn ghost" href="#pilot">How a pilot works</a></div>
+</div>
+<div><div class="shot"><img src="live.png" alt="SynrgyFare live network screen: a map of locations coloured by unpaid travel, with alerts beside it"></div>
+<small>Product screen with simulated demo data. Station names are real; counts are generated.</small></div>
+</div></section>
+
+<style>
+.prob{background:var(--deep);color:#eef2f1;padding-block:clamp(48px,6vw,88px)}
+.prob .w{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:48px;align-items:end}
+.prob .big{font:400 clamp(72px,12vw,150px)/.95 "Libre Caslon Text",Georgia,serif;color:#fff;font-feature-settings:"lnum" 1}
+.prob p{font-size:19px;color:#cfe3e0;max-width:44ch;margin-top:14px}
+.prob .src{font-size:13px;color:#9cc3be;margin-top:18px;max-width:none}
+.bars{display:grid;gap:12px}
+.bars div{display:grid;grid-template-columns:92px minmax(0,1fr) 62px;gap:12px;align-items:center;font-size:15px}
+.bars i{display:block;height:12px;background:#f08a5e;border-radius:2px}
+.bars span:last-child{text-align:right;font-weight:600}
+.src{font-size:13px;color:#9cc3be;margin-top:18px}
+@media(max-width:780px){.prob .w{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="prob"><div class="w">
+<div><div class="big">$152m</div><p>in fares went unpaid across the Opal network in 2025, and the evasion rate has more than doubled since 2019.</p></div>
+<div><div class="bars" id="bars"></div><p class="src">Source: Transport for NSW Fare Compliance Survey reports, May and November 2025. Revenue loss estimates by mode.</p></div>
+</div></section>
+
+<style>
+.sec{padding-block:clamp(56px,7vw,96px)}
+.sec h2{font-size:clamp(32px,4vw,46px);max-width:20ch;margin-bottom:40px}
+.cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px}
+.cols>div{border-top:2px solid var(--ink);padding-top:18px}
+.cols h3{font-size:19px;font-weight:600;margin-bottom:8px}
+.cols p{color:var(--ink2);font-size:16px}
+@media(max-width:980px){.cols{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.cols{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="what"><div class="w">
+<h2>One platform for the whole fare compliance week</h2>
+<div class="cols">
+<div><h3>See it</h3><p>Unpaid travel by location and hour across the network, with alerts when a site runs above its usual level.</p></div>
+<div><h3>Plan it</h3><p>A weekly roster and run sheets for every team, built from the data and approved by a supervisor before anything goes out.</p></div>
+<div><h3>Cover the gaps</h3><p>Plans for late nights and major events, starting with the gates, screens and partners already on the network.</p></div>
+<div><h3>Prove it</h3><p>Every change measured against comparison sites, with results ready for executives and Treasury.</p></div>
+</div>
+</div></section>
+
+<style>
+.pilot{background:var(--soft)}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:2px solid var(--ink)}
+.steps>div{padding:24px 28px 28px 0}
+.steps>div+div{padding-left:28px;border-left:1px solid var(--line)}
+.steps b{display:block;color:var(--teal);font-size:15px;font-weight:600;margin-bottom:6px}
+.steps h3{font:400 26px/1.15 "Libre Caslon Text",Georgia,serif;margin-bottom:10px}
+.steps p{color:var(--ink2)}
+.test{margin-top:36px;background:var(--bg);border-radius:10px;padding:22px 26px;font-size:17px;max-width:900px}
+@media(max-width:820px){.steps{grid-template-columns:minmax(0,1fr)}.steps>div+div{padding-left:0;border-left:0;border-top:1px solid var(--line)}}
+</style>
+<section class="sec pilot" id="pilot"><div class="w">
+<h2>Start small, with a measured answer</h2>
+<div class="steps">
+<div><b>First</b><h3>Free backtest</h3><p>Share a de-identified extract of past data for one region. We show what SynrgyFare would have recommended, at no cost.</p></div>
+<div><b>Then</b><h3>16-week pilot</h3><p>Half the teams in one region work SynrgyFare rosters and half work as usual. Fixed price, under the direct-buy limit for small businesses.</p></div>
+<div><b>Finally</b><h3>Results report</h3><p>The measured difference, the likely range and a recommendation. Continue only if it clears the bar agreed before day one.</p></div>
+</div>
+<p class="test"><strong>The test is set in writing before we start:</strong> more fare evaders found per officer hour than usual rosters, by a margin that is clearly not chance. You get all the raw data and workings to check it yourself.</p>
+</div></section>
+
+<style>
+.trust .cols>div{border-top-color:var(--teal)}
+</style>
+<section class="sec trust" id="trust"><div class="w">
+<h2>Built for a government buyer</h2>
+<div class="cols">
+<div><h3>Counts only</h3><p>Aggregated totals only. No card numbers, names, faces or footage.</p></div>
+<div><h3>People decide</h3><p>It recommends. A supervisor approves every roster, and every action is logged.</p></div>
+<div><h3>Fair by design</h3><p>It targets places and times, never individuals. Prompts and staffed gates come before fines.</p></div>
+<div><h3>Reviewed before real data</h3><p>Australian hosting, your staff sign-in, an independent security test and NSW AI Assessment Framework inputs, completed with you before go-live.</p></div>
+</div>
+</div></section>
+
+<style>
+.contact{background:var(--deep);color:#eef2f1}
+.contact .w{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:48px;align-items:start}
+.contact h2{color:#fff;margin-bottom:18px}
+.contact p{color:#cfe3e0;font-size:18px;max-width:46ch}
+.card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:26px 28px;display:grid;gap:16px}
+.card dt{font-size:13px;color:#9cc3be}
+.card dd{margin:2px 0 0;font-size:18px;font-weight:600;color:#fff;overflow-wrap:anywhere}
+.card dd a{color:#fff}
+.copy{justify-self:start;background:#f08a5e;color:#1b0d06;border:0;border-radius:6px;min-height:44px;padding:0 18px;font:600 15px Inter,sans-serif;cursor:pointer}
+@media(max-width:780px){.contact .w{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec contact" id="contact"><div class="w">
+<div><h2>See it working in 20 minutes</h2><p>We will walk your team through the live platform and set up a free backtest on your own data. One point of contact from first call to rollout.</p></div>
+<dl class="card">
+<div><dt>Contact</dt><dd>Ayush Agarwal, Founder</dd></div>
+<div><dt>Email</dt><dd><a href="mailto:ayush@synrgyfare.com.au">ayush@synrgyfare.com.au</a></dd></div>
+<div><dt>Phone</dt><dd>0422 170 085</dd></div>
+<button class="copy" id="copy" type="button">Copy email address</button>
+</dl>
+</div></section>
+
+<style>
+footer{border-top:1px solid var(--line);padding-block:28px;font-size:14px;color:var(--ink3)}
+footer .w{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
+</style>
+<footer><div class="w"><span>SynrgyFare is a product of Synrgy Connect Pty Ltd, Sydney. Registered supplier on buy.nsw.</span><span>© 2026 Synrgy Connect Pty Ltd</span></div></footer>
+
+<script>
+{
+const modes=[['Train',68.9],['Bus',60.0],['Light rail',11.3],['Metro',8.4],['Ferry',3.3]];
+document.getElementById('bars').innerHTML=modes.map(([m,v])=>`<div><span>${m}</span><i style="width:${(v/68.9*100).toFixed(1)}%"></i><span>$${v.toFixed(1)}m</span></div>`).join('');
+const b=document.getElementById('copy');
+b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('ayush@synrgyfare.com.au');b.textContent='Copied'}catch(e){b.textContent='ayush@synrgyfare.com.au'}});
+}
+</script>
+</body>
+</html>
