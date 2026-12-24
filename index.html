@@ -2,7 +2,7 @@
 <html lang="en-AU">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-5zpfwyQvljsMUKdB1ReqzPXExjKHAmjhBtR3996FCRk='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-5zpfwyQvljsMUKdB1ReqzPXExjKHAmjhBtR3996FCRk='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SynrgyFare | Fare compliance software for public transport</title>
@@ -12,6 +12,11 @@
 <meta property="og:title" content="SynrgyFare">
 <meta property="og:description" content="See where fares go missing. Recover them with the officers you already have.">
 <meta property="og:url" content="https://synrgyfare.com.au/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="http://synrgyfare.com.au/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='16' fill='%230b5d63'/%3E%3Cpath d='M10.5 9.5v13M21.5 9.5v13' stroke='%23fff' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpath d='M14 16h4' stroke='%23f08a5e' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
@@ -77,7 +82,7 @@ header .btn{min-height:38px;padding:0 16px;font-size:14.5px}
 
 /* numbers */
 .nums .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,6vw,96px);align-items:center}
-.big{font:600 clamp(88px,13vw,176px)/.88 "Inter Tight",Inter,sans-serif;letter-spacing:-.05em;font-feature-settings:"tnum" 1;
+.big{font:600 clamp(88px,13vw,176px)/.95 "Inter Tight",Inter,sans-serif;letter-spacing:-.04em;padding:0 .1em .04em 0;display:inline-block;font-feature-settings:"tnum" 1;
   background:linear-gradient(180deg,#fff 30%,#7fb6b0);-webkit-background-clip:text;background-clip:text;color:transparent}
 .nums p{font-size:19px;color:var(--ink2);max-width:36ch;margin-top:24px}
 .nums p b{color:var(--ink);font-weight:600}
