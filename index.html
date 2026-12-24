@@ -2,106 +2,123 @@
 <html lang="en-AU">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-82/d+4bIUcmTdmnRIuQOR4NOE+8hOjy9AjOMOPe7qgQ='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-5zpfwyQvljsMUKdB1ReqzPXExjKHAmjhBtR3996FCRk='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SynrgyFare | Fare compliance software for public transport</title>
 <meta name="description" content="SynrgyFare helps public transport fare compliance teams see where fares go unpaid, plan officer deployment and measure the results. A product of Synrgy Connect Pty Ltd, Sydney.">
-<meta name="color-scheme" content="light">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#061719">
 <meta property="og:title" content="SynrgyFare">
 <meta property="og:description" content="See where fares go missing. Recover them with the officers you already have.">
 <meta property="og:url" content="https://synrgyfare.com.au/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='16' fill='%230b5d63'/%3E%3Cpath d='M10.5 9.5v13M21.5 9.5v13' stroke='%23fff' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpath d='M14 16h4' stroke='%23f08a5e' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
 <style>
-:root{--bg:#ffffff;--ink:#14161a;--ink2:#41474b;--ink3:#646b6e;--line:#e2e5e4;--soft:#f1f5f4;--teal:#0b5d63;--teal2:#0e7179;--deep:#0a3438;--deep2:#0f4247;--coral:#e2683c;--coral2:#f08a5e;--mint:#cfe3e0}
+:root{--bg:#061719;--bg2:#0a2124;--card:#0c2629;--line:rgba(190,230,226,.12);--line2:rgba(190,230,226,.2);--ink:#eef5f4;--ink2:#a9bfbc;--ink3:#7d9592;--teal:#2bb3a6;--teal-d:#0b5d63;--green:#3ad29f;--coral:#f08a5e;--coral-d:#e2683c}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:84px}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,"Segoe UI",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
-h1,h2,h3,p,dl,dd,ol,ul{margin:0}
-h1,h2{font-family:"Libre Caslon Text",Georgia,serif;font-weight:400;line-height:1.08;font-feature-settings:"lnum" 1;text-wrap:balance}
-h2{font-size:clamp(32px,3.6vw,46px);max-width:22ch}
+html{scroll-behavior:smooth;scroll-padding-top:80px;background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,"Segoe UI",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,dl,dd,ol,ul,figure{margin:0}
+h1,h2,h3{font-family:"Inter Tight",Inter,system-ui,sans-serif;letter-spacing:-.022em;text-wrap:balance}
+h2{font-size:clamp(32px,3.8vw,50px);font-weight:600;line-height:1.06;max-width:20ch}
 a{color:var(--teal)}
-:focus-visible{outline:3px solid var(--coral);outline-offset:3px;border-radius:4px}
-.w{max-width:1280px;margin-inline:auto;padding-left:max(5vw,20px);padding-right:max(5vw,20px)}
-.sec{padding-block:clamp(64px,8vw,112px)}
-.lede{font-size:19px;color:var(--ink2);max-width:58ch}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:8px;background:var(--teal);color:#fff;font-weight:600;text-decoration:none;border:2px solid var(--teal);transition:background .15s}
-.btn:hover{background:var(--teal2);border-color:var(--teal2)}
-.btn.line{background:transparent;color:var(--ink);border-color:var(--ink)}
-.btn.line:hover{background:var(--ink);color:#fff}
-@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+:focus-visible{outline:2px solid var(--coral);outline-offset:3px;border-radius:6px}
+.w{max-width:1240px;margin-inline:auto;padding-left:max(5vw,20px);padding-right:max(5vw,20px)}
+.sec{padding-block:clamp(80px,10vw,140px)}
+.lede{font-size:18.5px;color:var(--ink2);max-width:56ch}
+.kick{font-size:14px;font-weight:600;color:var(--teal);margin-bottom:16px;display:block}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 20px;border-radius:999px;background:var(--ink);color:#061719;font-weight:600;font-size:15.5px;text-decoration:none;border:1px solid var(--ink);transition:background .15s,color .15s,border-color .15s;cursor:pointer;font-family:inherit}
+.btn:hover{background:#fff}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line2)}
+.btn.ghost:hover{border-color:var(--ink2)}
 
 /* header */
-header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line)}
-header .w{display:flex;align-items:center;gap:28px;min-height:72px}
-.logo{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font:700 21px "Libre Caslon Text",Georgia,serif}
+header{position:sticky;top:0;z-index:20;background:rgba(6,23,25,.72);backdrop-filter:blur(14px) saturate(1.3);border-bottom:1px solid var(--line)}
+header .w{display:flex;align-items:center;gap:28px;min-height:66px}
+.logo{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font:600 19px "Inter Tight",Inter,sans-serif;letter-spacing:-.02em}
 nav{margin-left:auto;display:flex;gap:26px}
-nav a{color:var(--ink2);text-decoration:none;font-weight:500;font-size:15.5px;padding-block:12px}
+nav a{color:var(--ink2);text-decoration:none;font-size:14.5px;padding-block:10px}
 nav a:hover{color:var(--ink)}
-header .btn{min-height:42px;padding:0 18px;font-size:15px}
+header .btn{min-height:38px;padding:0 16px;font-size:14.5px}
 @media(max-width:860px){nav{display:none}header .btn{margin-left:auto}}
 
 /* hero */
-.hero{padding-block:clamp(48px,7vw,96px) clamp(56px,7vw,96px);background:linear-gradient(180deg,#fff 0%,var(--soft) 100%)}
-.hero .w{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:center}
-.hero h1{font-size:clamp(40px,3.9vw,58px);letter-spacing:-.01em}
-.hero h1 em{font-style:italic;color:var(--teal)}
-.hero .lede{margin-top:22px}
-.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
-.facts{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:30px;padding:0;list-style:none;font-size:14.5px;color:var(--ink3)}
-.facts li{display:flex;align-items:center;gap:8px}
-.facts svg{flex:none}
-.frame{background:#fff;border-radius:14px;border:1px solid #d5dbda;box-shadow:0 30px 70px -20px rgba(10,52,56,.35),0 2px 6px rgba(10,52,56,.08);overflow:hidden}
-.bar{display:flex;align-items:center;gap:7px;height:34px;padding:0 14px;background:#f4f6f6;border-bottom:1px solid var(--line)}
-.bar i{width:10px;height:10px;border-radius:50%;background:#d3d8d7}
-.bar span{margin-left:12px;flex:1;max-width:280px;height:18px;border-radius:5px;background:#e7ebea}
-.frame img{display:block;width:100%;height:auto}
-.cap{font-size:13px;color:var(--ink3);margin-top:12px}
-@media(max-width:1000px){.hero .w{grid-template-columns:minmax(0,1fr)}}
+.hero{position:relative;padding-top:clamp(56px,8vw,112px);overflow:hidden;
+  background:radial-gradient(60% 50% at 50% 0%,rgba(43,179,166,.16),transparent 70%),var(--bg)}
+.hero .copy{text-align:center;display:grid;justify-items:center}
+.pill{text-decoration:none;display:inline-flex;align-items:center;gap:10px;font-size:13.5px;color:var(--ink2);border:1px solid var(--line2);border-radius:999px;padding:6px 14px 6px 8px;margin-bottom:28px;background:rgba(255,255,255,.02)}
+.pill b{background:rgba(58,210,159,.14);color:var(--green);font-weight:600;border-radius:999px;padding:2px 9px;font-size:12.5px}
+.hero h1{font-size:clamp(42px,6.4vw,84px);font-weight:600;line-height:1.0;max-width:15ch}
+.hero h1 span{color:var(--ink3)}
+.hero .lede{margin-top:24px;text-align:center}
+.cta{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:34px}
 
-/* problem */
-.prob{background:var(--deep);color:#eaf1f0;padding-block:clamp(64px,8vw,104px)}
-.prob .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,6vw,96px);align-items:center}
-.big{font:400 clamp(84px,13vw,168px)/.9 "Libre Caslon Text",Georgia,serif;color:#fff;font-feature-settings:"lnum" 1;letter-spacing:-.02em}
-.prob p{font-size:20px;color:var(--mint);max-width:36ch;margin-top:20px}
-.prob p b{color:#fff;font-weight:600}
-.bars{display:grid;gap:14px}
-.bars div{display:grid;grid-template-columns:96px minmax(0,1fr) 70px;gap:14px;align-items:center;font-size:15.5px}
-.bars i{display:block;height:14px;background:var(--coral2);border-radius:2px}
-.bars span:last-child{text-align:right;font-weight:600;color:#fff;font-feature-settings:"tnum" 1}
-.prob .src{font-size:13px;color:#9cc3be;margin-top:22px;max-width:none}
-@media(max-width:820px){.prob .w{grid-template-columns:minmax(0,1fr)}}
+/* scene */
+.scene{position:relative;margin-top:clamp(40px,6vw,72px)}
+.scene svg{display:block;width:100%;height:auto}
+.hud{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin-bottom:8px}
+.hud div{background:rgba(6,23,25,.7);border:1px solid var(--line2);border-radius:12px;padding:10px 14px;backdrop-filter:blur(6px)}
+.hud dt{font-size:12.5px;color:var(--ink3)}
+.hud dd{font:600 clamp(18px,2vw,26px)/1.15 "Inter Tight",Inter,sans-serif;font-feature-settings:"tnum" 1;letter-spacing:-.01em}
+.hud .c dd{color:var(--coral)}
+.hud .g dd{color:var(--green)}
+.legend{display:flex;gap:22px;justify-content:center;flex-wrap:wrap;font-size:13.5px;color:var(--ink3);margin-top:14px}
+.legend i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:7px;vertical-align:1px}
+@media(max-width:620px){.hud .x{display:none}}
 
-/* how */
-.head{display:grid;gap:18px;margin-bottom:52px}
-.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,3vw,44px)}
-.col{border-top:2px solid var(--ink);padding-top:22px}
-.col h3{font-size:21px;font-weight:600;margin-bottom:10px}
-.col p{color:var(--ink2)}
-.col .tag{display:inline-block;font-size:13.5px;font-weight:600;color:var(--teal);margin-bottom:12px}
-@media(max-width:900px){.cols{grid-template-columns:minmax(0,1fr)}}
-.quote{margin-top:56px;background:var(--soft);border-radius:14px;padding:30px 34px}
-.quote p{font:400 clamp(22px,2.2vw,28px)/1.35 "Libre Caslon Text",Georgia,serif;max-width:46ch}
+/* product */
+.product{position:relative;margin-top:clamp(56px,7vw,96px)}
+.product .frame{border-radius:16px;border:1px solid var(--line2);background:#0b1f21;padding:10px;box-shadow:0 40px 120px -30px rgba(43,179,166,.35)}
+.product img{display:block;width:100%;height:auto;border-radius:9px}
+.product::after{content:"";position:absolute;left:-2px;right:-2px;bottom:-2px;height:30%;background:linear-gradient(transparent,var(--bg) 92%);pointer-events:none;border-radius:0 0 16px 16px}
+.cap{font-size:13px;color:var(--ink3);text-align:center;margin-top:16px}
+
+/* numbers */
+.nums .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,6vw,96px);align-items:center}
+.big{font:600 clamp(88px,13vw,176px)/.88 "Inter Tight",Inter,sans-serif;letter-spacing:-.05em;font-feature-settings:"tnum" 1;
+  background:linear-gradient(180deg,#fff 30%,#7fb6b0);-webkit-background-clip:text;background-clip:text;color:transparent}
+.nums p{font-size:19px;color:var(--ink2);max-width:36ch;margin-top:24px}
+.nums p b{color:var(--ink);font-weight:600}
+.bars{display:grid;gap:16px}
+.bars div{display:grid;grid-template-columns:96px minmax(0,1fr) 72px;gap:14px;align-items:center;font-size:15px;color:var(--ink2)}
+.bars i{display:block;height:10px;border-radius:99px;background:linear-gradient(90deg,var(--coral-d),var(--coral))}
+.bars span:last-child{text-align:right;color:var(--ink);font-weight:600;font-feature-settings:"tnum" 1}
+.nums .src{font-size:13px;color:var(--ink3);margin-top:22px;max-width:none}
+@media(max-width:860px){.nums .w{grid-template-columns:minmax(0,1fr)}}
+
+/* features */
+.head{display:grid;gap:16px;margin-bottom:56px}
+.feat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{background:linear-gradient(180deg,var(--card),var(--bg2));border:1px solid var(--line);border-radius:18px;padding:26px 26px 30px;display:grid;gap:14px;align-content:start}
+.card svg{width:100%;height:auto;border-radius:10px;background:#081c1e;border:1px solid var(--line)}
+.card .when{font-size:13px;color:var(--teal);font-weight:600}
+.card h3{font-size:24px;font-weight:600}
+.card p{color:var(--ink2);font-size:15.5px}
+@media(max-width:940px){.feat{grid-template-columns:minmax(0,1fr)}}
+.say{margin-top:72px;text-align:center;font:500 clamp(24px,2.8vw,36px)/1.25 "Inter Tight",Inter,sans-serif;letter-spacing:-.02em;max-width:30ch;margin-inline:auto;color:var(--ink2)}
+.say b{color:var(--ink);font-weight:600}
 
 /* pilot */
-.pilot{background:var(--soft)}
-.steps{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;counter-reset:s}
-.steps li{position:relative;padding:30px 30px 30px 0;border-top:2px solid var(--ink);counter-increment:s}
-.steps li+li{padding-left:30px;border-left:1px solid #cfd6d5}
-.steps li::before{content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--teal);color:#fff;font-weight:600;font-size:15px;margin-bottom:18px}
-.steps h3{font:400 27px/1.15 "Libre Caslon Text",Georgia,serif;margin-bottom:10px}
-.steps p{color:var(--ink2)}
-.steps small{display:block;margin-top:14px;font-size:14px;font-weight:600;color:var(--teal)}
-@media(max-width:860px){.steps{grid-template-columns:minmax(0,1fr)}.steps li+li{padding-left:0;border-left:0}}
-.pass{margin-top:40px;background:#fff;border-left:4px solid var(--coral);border-radius:0 12px 12px 0;padding:22px 28px;font-size:18px;max-width:900px}
+.steps{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;counter-reset:s}
+.steps li{counter-increment:s;border:1px solid var(--line);border-radius:18px;padding:28px;background:var(--bg2);position:relative}
+.steps li::before{content:"0" counter(s);font:600 14px "Inter Tight",Inter,sans-serif;color:var(--ink3);display:block;margin-bottom:40px}
+.steps h3{font-size:24px;font-weight:600;margin-bottom:10px}
+.steps p{color:var(--ink2);font-size:15.5px}
+.steps small{display:inline-block;margin-top:18px;font-size:13px;font-weight:600;color:var(--green);background:rgba(58,210,159,.1);border-radius:99px;padding:4px 11px}
+.steps li:nth-child(2){border-color:rgba(43,179,166,.45);box-shadow:0 0 0 1px rgba(43,179,166,.2) inset}
+@media(max-width:900px){.steps{grid-template-columns:minmax(0,1fr)}}
+.pass{margin-top:22px;border:1px solid var(--line);border-radius:18px;padding:24px 28px;display:flex;gap:18px;align-items:flex-start;font-size:17px;color:var(--ink2)}
+.pass svg{flex:none;margin-top:3px}
+.pass strong{color:var(--ink)}
 
 /* safeguards */
-.safe{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(20px,2.6vw,36px)}
-.safe div{padding-top:20px;border-top:2px solid var(--teal)}
-.safe h3{font-size:19px;font-weight:600;margin-bottom:8px}
-.safe p{color:var(--ink2);font-size:16px}
+.safe{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.safe div{background:var(--bg);padding:28px 24px}
+.safe svg{margin-bottom:18px}
+.safe h3{font-size:18px;font-weight:600;margin-bottom:8px}
+.safe p{color:var(--ink2);font-size:15px}
 @media(max-width:980px){.safe{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.safe{grid-template-columns:minmax(0,1fr)}}
 
@@ -109,96 +126,105 @@ header .btn{min-height:42px;padding:0 18px;font-size:15px}
 .faq .w{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6vw,96px)}
 .faq details{border-top:1px solid var(--line)}
 .faq details:last-child{border-bottom:1px solid var(--line)}
-.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px;padding:22px 0;font-size:18.5px;font-weight:600}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px;padding:22px 0;font-size:17.5px;font-weight:500}
 .faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";font:400 28px/1 Inter,sans-serif;color:var(--teal);transition:transform .2s}
+.faq summary::after{content:"+";font:300 26px/1 Inter,sans-serif;color:var(--ink3);transition:transform .2s}
 .faq details[open] summary::after{transform:rotate(45deg)}
 .faq details p{padding:0 0 24px;color:var(--ink2);max-width:62ch}
 @media(max-width:860px){.faq .w{grid-template-columns:minmax(0,1fr)}}
 
 /* contact */
-.contact{background:var(--deep);color:#eaf1f0}
-.contact .w{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(36px,6vw,88px);align-items:center}
-.contact h2{color:#fff}
-.contact .lede{color:var(--mint);margin-top:18px}
-.card{background:var(--deep2);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:30px;display:grid;gap:18px}
-.card dt{font-size:13.5px;color:#9cc3be}
-.card dd{margin-top:2px;font-size:19px;font-weight:600;color:#fff;overflow-wrap:anywhere}
-.card dd a{color:#fff;text-decoration-color:rgba(255,255,255,.4)}
-.card .row{display:flex;gap:12px;flex-wrap:wrap;margin-top:6px}
-.card .btn{background:var(--coral2);border-color:var(--coral2);color:#1b0d06}
-.card .btn:hover{background:#f5a07a;border-color:#f5a07a}
-.card .btn.line{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
-@media(max-width:820px){.contact .w{grid-template-columns:minmax(0,1fr)}}
+.contact .box{border:1px solid var(--line2);border-radius:24px;padding:clamp(32px,6vw,72px);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:center;
+  background:radial-gradient(70% 90% at 100% 0%,rgba(43,179,166,.18),transparent 60%),var(--bg2)}
+.contact dl{display:grid;gap:16px}
+.contact dt{font-size:13px;color:var(--ink3)}
+.contact dd{font-size:18px;font-weight:600;overflow-wrap:anywhere}
+.contact dd a{color:var(--ink);text-decoration-color:var(--line2)}
+.contact .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px}
+@media(max-width:860px){.contact .box{grid-template-columns:minmax(0,1fr)}}
 
-footer{padding-block:30px;font-size:14px;color:var(--ink3)}
+footer{padding-block:36px;font-size:13.5px;color:var(--ink3);border-top:1px solid var(--line);margin-top:clamp(60px,8vw,100px)}
 footer .w{display:flex;gap:14px 28px;flex-wrap:wrap;justify-content:space-between}
 footer a{color:var(--ink3)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
 
 <header><div class="w">
-<a class="logo" href="#top" aria-label="SynrgyFare home"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="16" fill="#0b5d63"/><path d="M10.5 9.5v13M21.5 9.5v13" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M14 16h4" stroke="#f08a5e" stroke-width="2.6" stroke-linecap="round"/></svg>SynrgyFare</a>
+<a class="logo" href="#top" aria-label="SynrgyFare home"><svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="16" fill="#0b5d63"/><path d="M10.5 9.5v13M21.5 9.5v13" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M14 16h4" stroke="#f08a5e" stroke-width="2.6" stroke-linecap="round"/></svg>SynrgyFare</a>
 <nav aria-label="Main"><a href="#how">How it works</a><a href="#pilot">Pilot</a><a href="#safeguards">Safeguards</a><a href="#faq">Questions</a></nav>
 <a class="btn" href="#contact">Book a demo</a>
 </div></header>
 
 <main id="top">
 <section class="hero"><div class="w">
-<div>
-<h1>See where fares go missing. Recover them with the officers <em>you already have.</em></h1>
-<p class="lede">SynrgyFare gives fare compliance teams a daily picture of unpaid travel by location and hour, builds the week's officer deployment around it, and proves what changed.</p>
-<div class="cta"><a class="btn" href="#contact">Book a 20-minute demo</a><a class="btn line" href="#pilot">See how a pilot works</a></div>
-<ul class="facts">
-<li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="#0b5d63" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>No new hardware or staff</li>
-<li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="#0b5d63" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>No personal data</li>
-<li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="#0b5d63" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Registered NSW Government supplier</li>
-</ul>
+<div class="copy">
+<a class="pill" href="#pilot"><b>New</b>Free backtest for NSW fare compliance teams</a>
+<h1>Every gate has a gap. <span>Close it with the officers you already have.</span></h1>
+<p class="lede">SynrgyFare shows fare compliance teams where and when fares go unpaid, plans each week's officer deployment around it, and proves what changed.</p>
+<div class="cta"><a class="btn" href="#contact">Book a 20-minute demo</a><a class="btn ghost" href="#pilot">How a pilot works</a></div>
 </div>
-<figure style="margin:0">
-<div class="frame"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><span></span></div><img src="live.png" width="1200" height="609" alt="SynrgyFare live network screen: a map of Sydney locations coloured by unpaid travel, with the locations that need attention listed beside it"></div>
-<figcaption class="cap">The live network screen, shown with simulated demo data. Station names are real; counts are generated.</figcaption>
+
+<figure class="scene" aria-label="Animation: commuters walk through a row of Opal gates. Most tap on and the gate lights green. Some walk through without tapping and are highlighted in coral, while a counter of unpaid trips rises.">
+<dl class="hud" aria-hidden="true">
+<div class="g"><dt>Tapped on</dt><dd id="tapped">0</dd></div>
+<div class="c x"><dt>Walked through without paying</dt><dd id="missed">0</dd></div>
+<div class="c"><dt>Fares lost so far</dt><dd id="lost">$0</dd></div>
+</dl>
+<svg id="gates" viewBox="0 0 1200 440" role="img" aria-hidden="true"></svg>
+<figcaption class="legend"><span><i style="background:#3ad29f"></i>Paid</span><span><i style="background:#f08a5e"></i>Unpaid</span><span>Illustration only, not live data.</span></figcaption>
 </figure>
+
+<figure class="product">
+<div class="frame"><img src="live.png" width="1200" height="609" alt="SynrgyFare live network screen: a map of Sydney locations coloured by unpaid travel, with the locations that need attention listed beside it"></div>
+</figure>
+<p class="cap">The live network screen, shown with simulated demo data. Station names are real.</p>
 </div></section>
 
-<section class="prob" aria-labelledby="prob-h"><div class="w">
-<div><div class="big" id="prob-h">$152m</div><p>in fares went unpaid across the Opal network in 2025. The evasion rate has <b>more than doubled since 2019</b>, while the number of officers checking tickets hasn't kept pace.</p></div>
-<div><div class="bars" id="bars" role="img" aria-label="Estimated 2025 revenue lost to fare evasion by mode: Train $68.9m, Bus $60.0m, Light rail $11.3m, Metro $8.4m, Ferry $3.3m"></div><p class="src">Source: Transport for NSW Fare Compliance Survey reports, May and November 2025. Revenue loss estimates by mode.</p></div>
+<section class="sec nums" aria-labelledby="n-h"><div class="w">
+<div><span class="kick">The problem</span><div class="big" id="n-h">$152m</div><p>in fares went unpaid across the Opal network in 2025. The evasion rate has <b>more than doubled since 2019</b>, and officer numbers haven't kept pace.</p></div>
+<div><div class="bars" id="bars" role="img" aria-label="Estimated 2025 revenue lost to fare evasion by mode: Train $68.9m, Bus $60.0m, Light rail $11.3m, Metro $8.4m, Ferry $3.3m"></div><p class="src">Source: Transport for NSW Fare Compliance Survey reports, May and November 2025.</p></div>
 </div></section>
 
-<section class="sec" id="how"><div class="w">
-<div class="head"><h2>One platform for the whole fare compliance week</h2><p class="lede">Your team keeps making the calls. SynrgyFare makes sure every officer shift is spent where it counts, and shows the result.</p></div>
-<div class="cols">
-<div class="col"><span class="tag">Every morning</span><h3>See it</h3><p>Unpaid travel by location and hour across the network, with alerts when a site runs above its usual level.</p></div>
-<div class="col"><span class="tag">Every week</span><h3>Plan it</h3><p>A deployment plan and run sheets for every team, including late nights and major events. A supervisor approves before anything goes out.</p></div>
-<div class="col"><span class="tag">Every month</span><h3>Prove it</h3><p>Every change measured against comparison sites, so results are ready for executives and Treasury, not just a count of fines.</p></div>
+<section class="sec" id="how" style="padding-top:0"><div class="w">
+<div class="head"><span class="kick">How it works</span><h2>One platform for the whole fare compliance week</h2><p class="lede">Your team keeps making the calls. SynrgyFare makes sure every shift is spent where it counts, and shows the result.</p></div>
+<div class="feat">
+<div class="card">
+<svg viewBox="0 0 320 170" aria-hidden="true"><g fill="none" stroke="rgba(190,230,226,.14)"><path d="M20 140H300M20 105H300M20 70H300M20 35H300"/></g><g id="heat"></g></svg>
+<span class="when">Every morning</span><h3>See it</h3><p>Unpaid travel by location and hour across the network, with alerts when a site runs above its usual level.</p></div>
+<div class="card">
+<svg viewBox="0 0 320 170" aria-hidden="true"><g id="plan"></g></svg>
+<span class="when">Every week</span><h3>Plan it</h3><p>A deployment plan and run sheets for every team, including late nights and major events. A supervisor approves before anything goes out.</p></div>
+<div class="card">
+<svg viewBox="0 0 320 170" aria-hidden="true"><g fill="none" stroke="rgba(190,230,226,.14)"><path d="M20 140H300"/></g><path d="M20 120 C80 116 110 118 150 112 S230 108 300 104" fill="none" stroke="#7d9592" stroke-width="2.5" stroke-dasharray="5 6"/><path d="M20 120 C80 116 110 118 150 112 S220 70 300 46" fill="none" stroke="#3ad29f" stroke-width="3" stroke-linecap="round"/><line x1="150" y1="30" x2="150" y2="140" stroke="rgba(190,230,226,.3)" stroke-dasharray="3 4"/><text x="156" y="38" fill="#a9bfbc" font-size="11" font-family="Inter">Pilot starts</text><circle cx="300" cy="46" r="5" fill="#3ad29f"/><text x="246" y="34" fill="#3ad29f" font-size="12" font-weight="600" font-family="Inter">More found</text><text x="232" y="98" fill="#7d9592" font-size="11" font-family="Inter">Comparison sites</text></svg>
+<span class="when">Every month</span><h3>Prove it</h3><p>Every change measured against comparison sites, so results are ready for executives and Treasury, not just a count of fines.</p></div>
 </div>
-<div class="quote"><p>The question isn't how many officers you have. It's whether each shift is spent at the right place and the right time, and whether you can prove it worked.</p></div>
+<p class="say">It isn't about how many officers you have. <b>It's whether each shift is in the right place at the right time, and whether you can prove it.</b></p>
 </div></section>
 
-<section class="sec pilot" id="pilot"><div class="w">
-<div class="head"><h2>Start small, with a measured answer</h2><p class="lede">No big commitment up front. Each step earns the next.</p></div>
+<section class="sec" id="pilot" style="padding-top:0"><div class="w">
+<div class="head"><span class="kick">The pilot</span><h2>Start small, with a measured answer</h2><p class="lede">No big commitment up front. Each step earns the next.</p></div>
 <ol class="steps">
 <li><h3>Free backtest</h3><p>Share a de-identified extract of past data for one region. We show what SynrgyFare would have recommended and how that compares.</p><small>No cost</small></li>
-<li><h3>16-week pilot</h3><p>Half the teams in one region work SynrgyFare plans, half work as usual, starting with the busiest locations so the result is clear fast.</p><small>Fixed price, small business pathway</small></li>
+<li><h3>16-week pilot</h3><p>Half the teams in one region work SynrgyFare plans, half work as usual, starting with the busiest locations so the answer comes fast.</p><small>Fixed price</small></li>
 <li><h3>Results report</h3><p>The measured difference, the likely range and a recommendation. Continue only if it clears the bar agreed before day one.</p><small>You keep all the data</small></li>
 </ol>
-<p class="pass"><strong>The pass mark is set in writing before we start:</strong> more fare evaders found per officer hour than usual deployment, by a margin that is clearly not chance. If it doesn't clear the bar, you've lost nothing.</p>
+<p class="pass"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="#f08a5e" stroke-width="2"/><path d="M7.5 12.5l3 3 6-6.5" fill="none" stroke="#f08a5e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>The pass mark is set in writing before we start:</strong> more fare evaders found per officer hour than usual deployment, by a margin that is clearly not chance. If it doesn't clear the bar, you've lost nothing.</span></p>
 </div></section>
 
-<section class="sec" id="safeguards"><div class="w">
-<div class="head"><h2>Built for a government buyer</h2></div>
+<section class="sec" id="safeguards" style="padding-top:0"><div class="w">
+<div class="head"><span class="kick">Safeguards</span><h2>Built for a government buyer</h2></div>
 <div class="safe">
-<div><h3>Counts only</h3><p>Aggregated totals only. No card numbers, names, faces or footage, ever.</p></div>
-<div><h3>People decide</h3><p>It recommends. A supervisor approves every plan, and every action is logged in a tamper-evident record.</p></div>
-<div><h3>Fair by design</h3><p>It targets places and times, never individuals. Prompts and staffed gates come before fines.</p></div>
-<div><h3>Secure and Australian</h3><p>Hosted in Australia for each customer, with your staff sign-in, an independent security test and NSW AI Assessment Framework inputs before go-live.</p></div>
+<div><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#2bb3a6" stroke-width="1.8" stroke-linecap="round"><rect x="4" y="13" width="3" height="7" rx="1"/><rect x="10.5" y="8" width="3" height="12" rx="1"/><rect x="17" y="4" width="3" height="16" rx="1"/></svg><h3>Counts only</h3><p>Aggregated totals only. No card numbers, names, faces or footage, ever.</p></div>
+<div><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#2bb3a6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c1.2-3.6 4-5.5 7-5.5s5.8 1.9 7 5.5"/></svg><h3>People decide</h3><p>It recommends. A supervisor approves every plan, and every action is kept in a tamper-evident log.</p></div>
+<div><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#2bb3a6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10z"/></svg><h3>Fair by design</h3><p>It targets places and times, never individuals. Prompts and staffed gates come before fines.</p></div>
+<div><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#2bb3a6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg><h3>Secure and Australian</h3><p>Hosted in Australia for each customer, with your staff sign-in, an independent security test and NSW AI Assessment Framework inputs before go-live.</p></div>
 </div>
 </div></section>
 
 <section class="sec faq" id="faq" style="padding-top:0"><div class="w">
-<div><h2>Questions we usually get</h2><p class="lede" style="margin-top:18px">Something else on your mind? <a href="#contact">Ask us directly.</a></p></div>
+<div><span class="kick">Questions</span><h2>What teams usually ask</h2><p class="lede" style="margin-top:18px">Something else on your mind? <a href="#contact">Ask us directly.</a></p></div>
 <div>
 <details><summary>How quickly can it be running?</summary><p>From the day you give the go-ahead, we set up your own secure, Australian-hosted copy with your staff sign-in and load your data. We aim to have your team using it within about six weeks, and the pilot only starts once you've signed off that it's ready.</p></details>
 <details><summary>Do we need new equipment or extra staff?</summary><p>No. SynrgyFare works with information your agency already collects and the officers you already have. There's nothing to install on the network.</p></details>
@@ -209,23 +235,96 @@ footer a{color:var(--ink3)}
 </div>
 </div></section>
 
-<section class="sec contact" id="contact"><div class="w">
-<div><h2>See it working in 20 minutes</h2><p class="lede">We'll walk your team through the live platform and set up a free backtest on your own data. One point of contact from first call to rollout.</p></div>
-<dl class="card">
+<section class="contact" id="contact"><div class="w"><div class="box">
+<div><span class="kick">Get started</span><h2>See it working in 20 minutes</h2><p class="lede" style="margin-top:18px">We'll walk your team through the live platform and set up a free backtest on your own data. One point of contact from first call to rollout.</p></div>
+<dl>
 <div><dt>Contact</dt><dd>Ayush Agarwal, Founder</dd></div>
 <div><dt>Email</dt><dd><a href="mailto:ayush@synrgyfare.com.au?subject=SynrgyFare%20demo">ayush@synrgyfare.com.au</a></dd></div>
 <div><dt>Phone</dt><dd><a href="tel:+61422170085">0422 170 085</a></dd></div>
-<div class="row"><a class="btn" href="mailto:ayush@synrgyfare.com.au?subject=SynrgyFare%20demo">Email to book a demo</a><button class="btn line" id="copy" type="button">Copy email address</button></div>
+<div class="row"><a class="btn" href="mailto:ayush@synrgyfare.com.au?subject=SynrgyFare%20demo">Email to book a demo</a><button class="btn ghost" id="copy" type="button">Copy email</button></div>
 </dl>
-</div></section>
+</div></div></section>
 </main>
 
 <footer><div class="w"><span>SynrgyFare is a product of Synrgy Connect Pty Ltd, ABN 78 674 743 983, Sydney NSW. Registered supplier on buy.nsw.</span><span><a href="/.well-known/security.txt">Report a security issue</a> &nbsp; &copy; 2026 Synrgy Connect Pty Ltd</span></div></footer>
 
 <script>
 {
+const NS='http://www.w3.org/2000/svg';
+const el=(t,a,p)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e};
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* bars */
 const modes=[['Train',68.9],['Bus',60.0],['Light rail',11.3],['Metro',8.4],['Ferry',3.3]];
 document.getElementById('bars').innerHTML=modes.map(([m,v])=>`<div><span>${m}</span><i style="width:${(v/68.9*100).toFixed(1)}%"></i><span>$${v.toFixed(1)}m</span></div>`).join('');
+
+/* feature card: heat dots */
+const heat=document.getElementById('heat');
+for(let r=0;r<4;r++)for(let c=0;c<12;c++){const v=Math.max(0,Math.sin(c*.7+r*1.3)+Math.cos(c*.33-r)*.6);
+  el('circle',{cx:32+c*24,cy:35+r*35,r:3+v*4.2,fill:v>1.1?'#f08a5e':v>.6?'#2bb3a6':'rgba(190,230,226,.22)'},heat)}
+/* feature card: plan grid */
+const plan=document.getElementById('plan');const days=['M','T','W','T','F','S','S'];
+days.forEach((d,i)=>{el('text',{x:42+i*38,y:28,fill:'#7d9592','font-size':11,'font-family':'Inter','text-anchor':'middle'},plan).textContent=d;
+  [0,1,2].forEach(s=>{const on=(i*3+s*5)%4!==0;el('rect',{x:27+i*38,y:40+s*40,width:30,height:30,rx:6,fill:on?(s===2&&i>3?'#f08a5e':'#0b5d63'):'rgba(190,230,226,.07)',stroke:on?'none':'rgba(190,230,226,.12)'},plan)})});
+el('path',{d:'M282 140l6 6 12-12',fill:'none',stroke:'#3ad29f','stroke-width':3,'stroke-linecap':'round','stroke-linejoin':'round'},plan);
+
+/* gate scene */
+const svg=document.getElementById('gates');const W=1200,GX=640;
+const defs=el('defs',{},svg);
+const glow=el('radialGradient',{id:'gl'},defs);el('stop',{offset:'0','stop-color':'#2bb3a6','stop-opacity':.22},glow);el('stop',{offset:'1','stop-color':'#2bb3a6','stop-opacity':0},glow);
+el('ellipse',{cx:GX,cy:290,rx:560,ry:170,fill:'url(#gl)'},svg);
+if(innerWidth<700)svg.setAttribute('viewBox','330 70 640 380');
+const lanes=[{y:165,s:1.05},{y:280,s:1.32},{y:410,s:1.62}];
+lanes.forEach(L=>{el('line',{x1:40,x2:W-40,y1:L.y+2,y2:L.y+2,stroke:'rgba(190,230,226,.1)','stroke-width':1},svg);el('ellipse',{cx:GX,cy:L.y+3,rx:60*L.s,ry:5*L.s,fill:'rgba(43,179,166,.12)'},svg)});
+const layer=[];lanes.forEach(()=>layer.push(el('g',{},svg)));
+const gates=lanes.map((L,i)=>{const g=el('g',{transform:`translate(${GX},${L.y}) scale(${L.s})`},layer[i]);
+  el('rect',{x:-30,y:-46,width:20,height:48,rx:5,fill:'#0f2f31',stroke:'rgba(190,230,226,.25)'},g);
+  el('rect',{x:10,y:-46,width:20,height:48,rx:5,fill:'#0f2f31',stroke:'rgba(190,230,226,.25)'},g);
+  const reader=el('rect',{x:-27,y:-54,width:14,height:6,rx:2,fill:'#2bb3a6'},g);
+  const pl=el('rect',{x:-10,y:-28,width:10,height:4,rx:2,fill:'rgba(190,230,226,.5)'},g);
+  const pr=el('rect',{x:0,y:-28,width:10,height:4,rx:2,fill:'rgba(190,230,226,.5)'},g);
+  const ring=el('circle',{cx:-20,cy:-51,r:4,fill:'none',stroke:'#3ad29f','stroke-width':2,opacity:0},g);
+  return {g,reader,pl,pr,ring,t:0,kind:null}});
+function person(lane,evader){const L=lanes[lane];const g=el('g',{},layer[lane]);
+  const col=evader?'#f08a5e':'#d7e6e4';
+  const body=el('g',{},g);
+  el('rect',{x:-6,y:-30,width:12,height:20,rx:6,fill:col,opacity:evader?1:.9},body);
+  el('circle',{cx:0,cy:-37,r:5.5,fill:col},body);
+  const l1=el('rect',{x:-5,y:-12,width:4,height:12,rx:2,fill:col,opacity:.85},body);
+  const l2=el('rect',{x:1,y:-12,width:4,height:12,rx:2,fill:col,opacity:.85},body);
+  let halo=null;if(evader){halo=el('circle',{cx:0,cy:-22,r:22,fill:'#f08a5e',opacity:0},g);g.insertBefore(halo,body)}
+  return {g,body,l1,l2,halo,lane,x:-40-Math.random()*200,v:(58+Math.random()*30)*L.s,evader,done:false,ph:Math.random()*6}}
+let people=[],tapped=0,missed=0;
+const $t=document.getElementById('tapped'),$m=document.getElementById('missed'),$l=document.getElementById('lost');
+function hud(){$t.textContent=tapped.toLocaleString('en-AU');$m.textContent=missed.toLocaleString('en-AU');$l.textContent='$'+(missed*3.2).toLocaleString('en-AU',{maximumFractionDigits:0})}
+let spawn=0,count=0;
+function add(){const lane=Math.floor(Math.random()*3);count++;people.push(person(lane,count%9===4||Math.random()<.04))}
+for(let i=0;i<10;i++){add();people[people.length-1].x=60+Math.random()*(GX-140)}
+function fire(gate,ev){gate.t=1;gate.kind=ev}
+let last=performance.now();
+function frame(now){const dt=Math.min(.05,(now-last)/1000);last=now;
+  spawn-=dt;if(spawn<=0){add();spawn=.55+Math.random()*.6}
+  for(const p of people){const L=lanes[p.lane];
+    let v=p.v; if(!p.evader&&!p.done&&p.x>GX-70&&p.x<GX-40)v*=.35;
+    p.x+=v*dt;p.ph+=dt*v*.16;
+    const bob=Math.abs(Math.sin(p.ph))*2.2*L.s;
+    p.g.setAttribute('transform',`translate(${p.x},${L.y-bob}) scale(${L.s})`);
+    p.l1.setAttribute('transform',`rotate(${Math.sin(p.ph)*18} -3 -12)`);p.l2.setAttribute('transform',`rotate(${-Math.sin(p.ph)*18} 3 -12)`);
+    if(!p.done&&p.x>GX-12){p.done=true;fire(gates[p.lane],p.evader);if(p.evader){missed++;p.flash=1}else tapped++;hud()}
+    if(p.halo&&p.flash>0){p.flash=Math.max(0,p.flash-dt*.7);p.halo.setAttribute('opacity',(p.flash*.35).toFixed(3))}
+  }
+  people=people.filter(p=>{if(p.x>W+40){p.g.remove();return false}return true});
+  for(const g of gates){if(g.t>0){g.t=Math.max(0,g.t-dt*1.6);const k=g.t;
+      g.reader.setAttribute('fill',g.kind?(k>0?'#f08a5e':'#2bb3a6'):(k>0?'#3ad29f':'#2bb3a6'));
+      const open=g.kind?0:Math.min(1,k*2.2);g.pl.setAttribute('transform',`rotate(${-open*80} -10 -26)`);g.pr.setAttribute('transform',`rotate(${open*80} 10 -26)`);
+      g.ring.setAttribute('opacity',g.kind?0:k.toFixed(2));g.ring.setAttribute('r',(4+(1-k)*12).toFixed(1))}}
+  if(running)requestAnimationFrame(frame)}
+let running=!reduce;
+if(reduce){people.forEach(p=>{const L=lanes[p.lane];p.g.setAttribute('transform',`translate(${p.x},${L.y}) scale(${L.s})`);if(p.halo)p.halo.setAttribute('opacity',.3)});tapped=1284;missed=139;hud()}
+else{tapped=1240;missed=133;hud();requestAnimationFrame(frame);
+  document.addEventListener('visibilitychange',()=>{if(document.hidden)running=false;else if(!running){running=true;last=performance.now();requestAnimationFrame(frame)}})}
+
+/* copy */
 const b=document.getElementById('copy');
 b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('ayush@synrgyfare.com.au');b.textContent='Copied'}catch(e){b.textContent='ayush@synrgyfare.com.au'}});
 }
